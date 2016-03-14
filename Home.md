@@ -9,6 +9,6 @@ This repository is an experimental project to see if we can automate the collect
 
 This is very much a Work-In-Progress right now.
 
-* Data to collect
-* Collection mechanisms
-* Database information
+* [[Data to collect]]
+* [[Collection mechanisms]]
+* [[Database information]]
