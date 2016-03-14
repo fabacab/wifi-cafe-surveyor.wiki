@@ -1,6 +1,6 @@
 What network security devices are present in the Wi-Fi café you're at? Anecdotally:
 
-> Some larger chains have begun buying Cisco SonicWall or Barricuda boxes, basically tiny network security appliances. Sometimes they are configured pretty restrictively. Smaller coffee shops still tend to use consumer 
+> Some larger chains have begun buying Cisco, SonicWALL, or Barracuda boxes, basically tiny network security appliances. Sometimes they are configured pretty restrictively. Smaller coffee shops still tend to use consumer 
 routers, IME.
 
 Is this true? How true? Let's find out.
